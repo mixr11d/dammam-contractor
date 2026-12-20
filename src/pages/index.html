@@ -1,0 +1,89 @@
+<section class="hero" style="--hero-bg: url('{{HERO_BG_URL}}');">
+  <div class="container hero-split">
+    <div class="hero__content">
+      <span class="hero__badge">معاينة مجانية في {{CITY}} • {{WARRANTY}}</span>
+      <h1 class="hero__title">{{SITE_FULL_NAME}} — تنفيذ احترافي بسعر مخفض</h1>
+      <p class="hero__subtitle">
+        {{SITE_DESCRIPTION}}.
+      </p>
+      <div class="hero__ctas">
+        <a href="{{PHONE_HREF}}" class="btn btn--accent btn--lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          اتصال مباشر: {{PHONE_DISPLAY}}
+        </a>
+        <a href="{{WHATSAPP_URL}}" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.313-4.984-4.359-5.141-4.563-.141-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375s.406 0 .578.016c.188.016.438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.297.5-.156.172-.313.391-.453.516-.156.141-.313.297-.141.594.172.297.781 1.281 1.672 2.078 1.156 1.031 2.125 1.344 2.422 1.5.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.719.813 2.016.953.297.156.484.219.563.344.078.125.078.719-.172 1.422z"/></svg>
+          تواصل واتساب الآن
+        </a>
+      </div>
+      <div class="hero__trust">
+        <span>✓ المحافظة على الأثاث والنظافة</span>
+        <span>✓ دقة تنفيذ وسرعة إنجاز</span>
+        <span>✓ أمانة ومصداقية</span>
+      </div>
+    </div>
+
+    <aside class="hero__form-card" aria-label="نموذج طلب الخدمة السريع">
+      <h2 class="hero__form-title">احجز معاينة مجانية في {{CITY}}</h2>
+      <p class="hero__form-sub">أدخل بياناتك ليتم تحويلك مباشرة إلى واتساب {{SITE_SHORT_NAME}}.</p>
+      {{WHATSAPP_FORM}}
+    </aside>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-kicker">خدماتنا المتكاملة في {{CITY}}</span>
+      <h2 class="section-title">جميع أعمال الأصباغ والديكورات والعوازل والترميم</h2>
+      <p class="section-lead">اختر الخدمة المطلوبة لاستعراض التفاصيل والصور الفعلية لأعمالنا أو طلب عرض سعر فوري عبر واتساب.</p>
+    </header>
+
+    <div class="services-grid">
+      {{SERVICES_CARDS}}
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="features">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-kicker">لماذا يثق بنا عملاء {{CITY}}؟</span>
+      <h2 class="section-title">مميزات العمل مع {{SITE_SHORT_NAME}}</h2>
+      <p class="section-lead">فريق متكامل بخبرة طويلة يجمع بين جودة التشطيب، الأمانة والمصداقية، والالتزام بالأسعار المخفضة.</p>
+    </header>
+
+    <ul class="features-list">
+      {{FEATURES_LIST}}
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="districts">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-kicker">تغطية سريعة لموقعك</span>
+      <h2 class="section-title">أحياء {{CITY}} التي نصل إليها للمعاينة المجانية</h2>
+      <p class="section-lead">نخدم جميع أحياء {{CITY}} الأكثر طلباً بسرعة استجابة ومواعيد دقيقة.</p>
+    </header>
+
+    <ul class="districts-list">
+      {{DISTRICTS_CHIPS}}
+    </ul>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="cta-banner">
+      <h2 class="cta-banner__title">جاهزون لتنفيذ مشروعك في {{CITY}} بسعر مخفض وضمان معتمد</h2>
+      <p class="cta-banner__desc">
+        تواصل مع {{SITE_SHORT_NAME}} الآن لحجز معاينة مجانية ومعرفة التكلفة الدقيقة قبل البدء.
+      </p>
+      <div class="cta-banner__actions">
+        <a href="{{PHONE_HREF}}" class="btn btn--accent btn--lg">اتصل الآن: {{PHONE_DISPLAY}}</a>
+        <a href="/gallery/" class="btn btn--outline-light btn--lg">تصفح معرض الأعمال</a>
+      </div>
+    </div>
+  </div>
+</section>
