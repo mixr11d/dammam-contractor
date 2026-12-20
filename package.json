@@ -1,0 +1,13 @@
+{
+  "name": "dammam-contractor-site",
+  "version": "1.0.0",
+  "description": "الموقع الرسمي لمقاول الدمام للأصباغ والديكورات والعوازل والترميم",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node scripts/build.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
