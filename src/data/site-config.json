@@ -3,7 +3,7 @@
     "fullName": "مقاول الدمام للأصباغ والديكورات",
     "shortName": "مقاول الدمام",
     "specialty": "أصباغ وديكورات",
-    "description": "تنفيذ جميع أعمال الأصباغ الداخلية والخارجية والأبواب بكل أنواعها وتركيب ديكورات شاشات ومجالس وغرف نوم بكل أشكالها وأنواعها وتركيب بديل الرخام وبديل الخشب وبديل الشيبورد حسب الطلب وتنفيذ عوازل الأسطح المائية والحرارية وأعمال الترميم والتشطيب للمباني والشقق",
+    "description": "تنفيذ جميع أعمال الأصباغ الداخلية والخارجية والأبواب بكل أنواعها وتركيب ديكورات شاشات ومجالس ومداخل وغرف نوم بكل أشكالها وأنواعها وتركيب المرايات وبديل الرخام وبديل الخشب وبديل الشيبورد حسب الطلب وتنفيذ عوازل الأسطح المائية والحرارية وأعمال الترميم والتشطيب للمباني والشقق",
     "city": "الدمام",
     "districts": "جميع أحياء الدمام الأكثر طلباً لخدماتنا (الشاطئ، الفيصلية، المزروعية، الفيحاء، الفرسان، طيبة، المنار، أحد، النور، الضباب، بدر، الحمراء، الجلوية، العزيزية، الخالدية، الريان)",
     "districtsList": [
@@ -55,6 +55,8 @@
       "exterior-painting": "exterior-painting-execution-1_result.webp",
       "door-painting": "door-painting-1_result.webp",
       "tv-decor": "tv-wall-decor-1_result.webp",
+      "majlis-bedroom-decor": "majlis-decor_result.webp",
+      "mirrors": "mirrors-1_result.webp",
       "marble-alternative": "marble-alternative-installation_result.webp",
       "wood-alternative": "wood-alternative-7_result.webp",
       "chipboard-installation": "chipboard-installation (1)_result.webp",
@@ -157,8 +159,8 @@
       "slug": "tv-decor",
       "title": "تركيب ديكور شاشة",
       "shortTitle": "ديكور شاشة",
-      "subtitle": "تصميم وتركيب ديكورات شاشات ومجالس وغرف نوم حسب الطلب بالدمام",
-      "description": "تركيب ديكورات شاشات البلازما والمجالس وغرف النوم بكل أشكالها وأنواعها مع دمج الإضاءة المخفية والتشطيب الدقيق.",
+      "subtitle": "تصميم وتركيب ديكورات شاشات البلازما حسب الطلب بالدمام",
+      "description": "تركيب ديكورات شاشات البلازما للصالات والمجالس بكل أشكالها وأنواعها مع دمج الإضاءة المخفية والتشطيب الدقيق.",
       "coverImage": "tv-wall-decor-1_result.webp",
       "images": [
         "tv-wall-decor-1_result.webp",
@@ -166,11 +168,52 @@
         "tv-wall-decor-3_result.webp",
         "tv-wall-decor-4_result.webp",
         "tv-wall-decor-5_result.webp",
-        "tv-wall-decor-6_result.webp",
+        "tv-wall-decor-6_result.webp"
+      ]
+    },
+    {
+      "id": "majlis-bedroom-decor",
+      "slug": "majlis-bedroom-decor",
+      "title": "ديكورات مجالس ومداخل وغرف نوم",
+      "shortTitle": "مجالس ومداخل وغرف نوم",
+      "subtitle": "تصميم وتنفيذ ديكورات المجالس والمداخل وغرف النوم بأحدث الأشكال في الدمام",
+      "description": "تنفيذ ديكورات المجالس والمداخل وغرف النوم بكل أشكالها بدمج الدهانات وبديل الخشب والرخام والمرايات حسب الطلب وبسعر مخفض.",
+      "coverImage": "majlis-decor_result.webp",
+      "images": [
+        "majlis-decor_result.webp",
+        "bedroom-decor_result.webp",
+        "bedroom-decor (1)_result.webp",
+        "bedroom-decor (2)_result.webp",
+        "bedroom-decor (3)_result.webp",
+        "bedroom-decor (4)_result.webp",
+        "bedroom-decor (5)_result.webp",
+        "bedroom-decor (6)_result.webp",
+        "bedroom-decor (7)_result.webp",
         "bedroom-tv-majlis-decor-4_result_result.webp",
         "bedroom-tv-majlis-decor-5_result_result.webp",
         "bedroom-tv-majlis-decor-6_result_result.webp",
         "bedroom-tv-majlis-decor-7_result_result.webp"
+      ]
+    },
+    {
+      "id": "mirrors",
+      "slug": "mirrors",
+      "title": "تركيب مرايات ديكور",
+      "shortTitle": "المرايات",
+      "subtitle": "تفصيل وتركيب مرايات ديكور جدارية مشطوفة ومضيئة للمجالس والمداخل بالدمام",
+      "description": "تفصيل وتركيب مرايات الديكور المشطوفة والمعينات والمضيئة للمداخل والمجالس وغرف النوم والمغاسل بدقة تنفيذ عالية.",
+      "coverImage": "mirrors-1_result.webp",
+      "images": [
+        "mirrors-1_result.webp",
+        "mirrors-1.jpeg",
+        "mirrors-2_result.webp",
+        "mirrors-6_result.webp",
+        "mirrors-7_result.webp",
+        "mirrors (1)_result.webp",
+        "mirrors (3)_result.webp",
+        "mirrors (4)_result.webp",
+        "mirrors (5)_result.webp",
+        "mirrors (6)_result.webp"
       ]
     },
     {
@@ -282,8 +325,8 @@
       "source": "index.html",
       "slug": "",
       "navKey": "home",
-      "title": "مقاول الدمام للأصباغ والديكورات | أصباغ وديكورات وعوازل وترميم",
-      "description": "مقاول الدمام لتنفيذ الأصباغ الداخلية والخارجية ورش الأبواب وتركيب ديكورات الشاشات وبديل الرخام والخشب والشيبورد وعوازل الأسطح والترميم بالدمام مع معاينة مجانية وضمان.",
+      "title": "مقاول الدمام للأصباغ والديكورات | أصباغ وديكورات ومرايات وعوازل وترميم",
+      "description": "مقاول الدمام لتنفيذ الأصباغ الداخلية والخارجية ورش الأبواب وديكورات الشاشات والمجالس والمداخل وغرف النوم والمرايات وبديل الرخام والخشب والشيبورد وعوازل الأسطح والترميم بالدمام.",
       "heroKey": "home"
     },
     {
@@ -314,9 +357,25 @@
       "source": "tv-decor.html",
       "slug": "tv-decor",
       "navKey": "tv-decor",
-      "title": "تركيب ديكور شاشة ومجالس وغرف نوم بالدمام | مقاول الدمام",
-      "description": "تنفيذ وتركيب ديكور شاشات البلازما والمجالس وغرف النوم حسب الطلب بالدمام بتصاميم عصرية وفريق متكامل.",
+      "title": "تركيب ديكور شاشة بالدمام حسب الطلب | مقاول الدمام",
+      "description": "تنفيذ وتركيب ديكور شاشات البلازما حسب الطلب بالدمام بتصاميم عصرية مع الإضاءة المخفية وفريق متكامل.",
       "heroKey": "tv-decor"
+    },
+    {
+      "source": "majlis-bedroom-decor.html",
+      "slug": "majlis-bedroom-decor",
+      "navKey": "majlis-bedroom-decor",
+      "title": "ديكورات مجالس ومداخل وغرف نوم بالدمام | مقاول الدمام",
+      "description": "تصميم وتنفيذ ديكورات المجالس والمداخل وغرف النوم بالدمام بكل أشكالها بأسعار مخفضة ومعاينة مجانية وضمان معتمد.",
+      "heroKey": "majlis-bedroom-decor"
+    },
+    {
+      "source": "mirrors.html",
+      "slug": "mirrors",
+      "navKey": "mirrors",
+      "title": "تركيب مرايات ديكور بالدمام للمجالس والمداخل | مقاول الدمام",
+      "description": "تفصيل وتركيب مرايات ديكور مشطوفة ومعينات ومرايات بإضاءة مخفية بالدمام بدقة تنفيذ عالية وسعر مخفض ومعاينة مجانية.",
+      "heroKey": "mirrors"
     },
     {
       "source": "marble-alternative.html",
@@ -363,7 +422,7 @@
       "slug": "gallery",
       "navKey": "gallery",
       "title": "معرض الأعمال المصنف | مقاول الدمام للأصباغ والديكورات",
-      "description": "تصفح معرض أعمال مقاول الدمام في الأصباغ الداخلية والخارجية ورش الأبواب وديكورات الشاشات وبديل الرخام والخشب والشيبورد والعوازل والترميم.",
+      "description": "تصفح معرض أعمال مقاول الدمام في الأصباغ والمرايات وديكورات المجالس والمداخل وغرف النوم والشاشات والبدائل والعوازل والترميم.",
       "heroKey": "gallery"
     },
     {
@@ -379,7 +438,7 @@
       "slug": "contact",
       "navKey": "contact",
       "title": "اتصل بنا لطلب معاينة مجانية بالدمام | مقاول الدمام",
-      "description": "تواصل مع مقاول الدمام اتصالاً أو واتساب لحجز معاينة مجانية في أحياء الدمام لأعمال الأصباغ والديكورات والعوازل والترميم.",
+      "description": "تواصل مع مقاول الدمام اتصالاً أو واتساب لحجز معاينة مجانية في أحياء الدمام لأعمال الأصباغ والديكورات والمرايات والعوازل والترميم.",
       "heroKey": "contact"
     },
     {
@@ -387,7 +446,7 @@
       "slug": "faq",
       "navKey": "faq",
       "title": "الأسئلة الشائعة | مقاول الدمام للأصباغ والديكورات",
-      "description": "إجابات واضحة حول أسعار وخطوات الأصباغ والديكورات وبديل الرخام والخشب والشيبورد وعوازل الأسطح والضمان في الدمام.",
+      "description": "إجابات واضحة حول أسعار وخطوات الأصباغ والمرايات والديكورات وبديل الرخام والخشب والشيبورد وعوازل الأسطح والضمان في الدمام.",
       "heroKey": "faq"
     },
     {
