@@ -1,0 +1,25 @@
+<section class="hero hero--sub" style="--hero-bg: url('{{HERO_BG_URL}}');">
+  <div class="container hero__content">
+    <span class="hero__badge">خطأ 404</span>
+    <h1 class="hero__title">عذراً، الصفحة المطلوبة غير متوفرة</h1>
+    <p class="hero__subtitle">
+      قد يكون الرابط قد تغيّر أو غير موجود. يمكنك العودة إلى الصفحة الرئيسية لـ {{SITE_SHORT_NAME}} أو تصفح خدماتنا والتواصل معنا مباشرة.
+    </p>
+    <div class="hero__ctas">
+      <a href="/" class="btn btn--accent btn--lg">العودة للرئيسية</a>
+      <a href="{{PHONE_HREF}}" class="btn btn--outline-light btn--lg">اتصال مباشر: {{PHONE_DISPLAY}}</a>
+      <a href="{{WHATSAPP_URL}}" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">تواصل واتساب</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="section-title">تصفح خدماتنا في {{CITY}}</h2>
+    </header>
+    <div class="services-grid">
+      {{SERVICES_CARDS}}
+    </div>
+  </div>
+</section>
