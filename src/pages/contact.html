@@ -1,0 +1,59 @@
+<section class="hero hero--sub" style="--hero-bg: url('{{HERO_BG_URL}}');">
+  <div class="container hero__content">
+    <span class="hero__badge">معاينة مجانية • {{CITY}}</span>
+    <h1 class="hero__title">اتصل بـ {{SITE_SHORT_NAME}} لحجز معاينة مجانية</h1>
+    <p class="hero__subtitle">
+      يسعدنا تواصلك هاتفياً أو عبر الواتساب لطلب خدمات الأصباغ الداخلية والخارجية ورش الأبواب والديكورات وبديل الرخام والخشب والشيبورد وعوازل الأسطح والترميم في {{CITY}}.
+    </p>
+    <div class="hero__ctas">
+      <a href="{{PHONE_HREF}}" class="btn btn--accent btn--lg">اتصال مباشر: {{PHONE_DISPLAY}}</a>
+      <a href="{{WHATSAPP_URL}}" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">محادثة واتساب فورية</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container info-grid">
+    <article class="card-box">
+      <h2>بيانات التواصل المباشر</h2>
+      <ul class="check-list">
+        <li><strong>اسم النشاط:</strong> {{SITE_FULL_NAME}}</li>
+        <li><strong>رقم الجوال المباشر:</strong> <a href="{{PHONE_HREF}}">{{PHONE_DISPLAY}}</a></li>
+        <li><strong>المدينة والتغطية:</strong> {{DISTRICTS}}</li>
+        <li><strong>المعاينة المجانية:</strong> {{FREE_INSPECTION}}</li>
+        <li><strong>الضمان:</strong> {{WARRANTY}}</li>
+      </ul>
+      <div style="margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px;">
+        <a href="{{PHONE_HREF}}" class="btn btn--accent">اتصال: {{PHONE_DISPLAY}}</a>
+        <a href="{{WHATSAPP_URL}}" class="btn btn--whatsapp" target="_blank" rel="noopener">واتساب مباشر</a>
+      </div>
+    </article>
+
+    <article class="card-box">
+      <h2>الخدمات المتوفرة لطلب المعاينة</h2>
+      <ul class="check-list">
+        <li><a href="/interior-painting/">تنفيذ أصباغ داخلية مع معجون وتأسيس</a></li>
+        <li><a href="/exterior-painting/">تنفيذ أصباغ خارجية وبروفايل ورشة</a></li>
+        <li><a href="/door-painting/">رش وتجديد أبواب خشب وحديد</a></li>
+        <li><a href="/tv-decor/">تركيب ديكور شاشة ومجالس وغرف نوم</a></li>
+        <li><a href="/marble-alternative/">تركيب بديل الرخام</a> / <a href="/wood-alternative/">بديل الخشب</a> / <a href="/chipboard-installation/">بديل الشيبورد</a></li>
+        <li><a href="/roof-insulation/">تنفيذ عوازل أسطح مائي وحراري</a></li>
+        <li><a href="/renovation-finishing/">ترميم وتشطيب مباني وشقق</a></li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-kicker">نموذج الطلب السريع</span>
+      <h2 class="section-title">أرسل طلبك مباشرة عبر واتساب</h2>
+      <p class="section-lead">املأ البيانات ليتم فتح محادثة واتساب تلقائياً برسالة منسقة تشمل تفاصيل خدمتك.</p>
+    </header>
+
+    <div class="form-wrapper">
+      {{WHATSAPP_FORM}}
+    </div>
+  </div>
+</section>
