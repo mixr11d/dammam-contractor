@@ -1,0 +1,44 @@
+<section class="hero hero--sub" style="--hero-bg: url('{{HERO_BG_URL}}');">
+  <div class="container hero__content">
+    <span class="hero__badge">أعمال منفذة في {{CITY}} • جودة عالية</span>
+    <h1 class="hero__title">معرض أعمال {{SITE_SHORT_NAME}}</h1>
+    <p class="hero__subtitle">
+      شاهد نماذج أعمالنا الفعلية والمصنفة في الأصباغ الداخلية والخارجية ورش الأبواب وديكورات الشاشات وبديل الرخام والخشب والشيبورد وعوازل الأسطح والترميم.
+    </p>
+    <div class="hero__ctas">
+      <a href="{{PHONE_HREF}}" class="btn btn--accent btn--lg">اتصال مباشر: {{PHONE_DISPLAY}}</a>
+      <a href="{{WHATSAPP_URL}}" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">طلب عمل مشابه واتساب</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-kicker">تصفية سريعة حسب الخدمة</span>
+      <h2 class="section-title">تصفح صور الأعمال حسب التخصص</h2>
+      <p class="section-lead">اختر التصنيف المطلوب أو اضغط على أي صورة لعرضها بالحجم الكامل.</p>
+    </header>
+
+    <div class="gallery-filters" role="group" aria-label="تصفية معرض الأعمال">
+      {{GALLERY_FILTERS}}
+    </div>
+
+    {{GALLERY_ALL}}
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="cta-banner">
+      <h2 class="cta-banner__title">هل أعجبك أحد الأعمال؟ اطلب معاينة مجانية في {{CITY}}</h2>
+      <p class="cta-banner__desc">
+        فريق {{SITE_SHORT_NAME}} جاهز للوصول لموقعك لتنفيذ العمل المطلوب بدقة وسرعة إنجاز وسعر مخفض.
+      </p>
+      <div class="cta-banner__actions">
+        <a href="{{PHONE_HREF}}" class="btn btn--accent btn--lg">اتصل الآن: {{PHONE_DISPLAY}}</a>
+        <a href="{{WHATSAPP_URL}}" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">تواصل واتساب</a>
+      </div>
+    </div>
+  </div>
+</section>
